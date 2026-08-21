@@ -1,16 +1,24 @@
-## Hi there 👋
+# Cybersecurity Portfolio
 
-<!--
-**Tals101/Tals101** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Security-focused IT professional building hands-on experience across **Security Engineering, Detection Engineering, Cloud Security, and Incident Response**.
 
-Here are some ideas to get you started:
+My portfolio includes practical labs and projects involving:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* 🔐 Detection Engineering & Threat Hunting
+* ☁️ AWS Cloud Security & Threat Detection
+* ☸️ Kubernetes Security
+* 🛡️ Wazuh & Falco
+* 🐳 Docker & Container Security
+* 🚨 Incident Response & Security Investigations
+* 🔄 Secure CI/CD & Automation
+* 🖥️ Linux & Windows Security
+
+## Featured Cybersecurity Projects
+
+My repositories contain hands-on security labs, investigations, detection rules, architecture diagrams, evidence, and technical reports.
+
+👉 **Main Lab Portfolio:** [home-cyberlab](https://github.com/Tals101/home-cyberlab)
+
+---
+
+*Continuously building practical security engineering and detection capabilities through hands-on labs and real-world scenarios.*
