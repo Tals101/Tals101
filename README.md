@@ -29,7 +29,7 @@ Hands-on security projects built in my own lab:
 
 - **Wazuh:** [threat hunting](https://github.com/Tals101/home-cyberlab/tree/main/threat-hunting-with-wazuh) and [adversary emulation](https://github.com/Tals101/home-cyberlab/tree/main/adversary-emulation-lab) with Sysmon and Linux telemetry
 - **AWS:** [cloud threat detection](https://github.com/Tals101/home-cyberlab/tree/main/aws-cloud-threat-detection-lab) and [IAM detection](https://github.com/Tals101/home-cyberlab/tree/main/aws-iam-detection-lab) with CloudTrail, CloudWatch and GuardDuty
-- **Kubernetes:** [attack detection](https://github.com/Tals101/home-cyberlab/tree/main/Kubernetes-Attack-Detection-Lab) and a [cloud-native SOC](https://github.com/Tals101/home-cyberlab/tree/main/cloud-native-soc) with Falco, Grafana and Loki
+- **Kubernetes:** [attack detection](https://github.com/Tals101/home-cyberlab/tree/main/kubernetes-attack-detection-lab) and a [cloud-native SOC](https://github.com/Tals101/home-cyberlab/tree/main/cloud-native-soc) with Falco, Grafana and Loki
 - **Container security:** [image security pipeline](https://github.com/Tals101/home-cyberlab/tree/main/container-image-security-pipeline) and [Docker hardening](https://github.com/Tals101/home-cyberlab/tree/main/advanced-docker-lab)
 - **Detection engineering:** [Kubernetes detection rules](https://github.com/Tals101/home-cyberlab/tree/main/detection-engineering-k8s-lab), tested against simulated attacks
 
