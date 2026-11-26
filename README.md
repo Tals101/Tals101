@@ -4,6 +4,10 @@ Cybersecurity student at **Lynn University** (B.S. in Cybersecurity, minor in Da
 
 I learn by building: lab environments, detections, automation and release controls, each tested against realistic scenarios and documented with the evidence behind the results, including what did not work.
 
+## Experience
+
+- **Intern, [Penti.ai](https://penti.ai/)** (November 2026 – present): an AI-driven penetration testing platform that uses autonomous agents to show which exposed assets an attacker could actually reach.
+
 ## Certifications
 
 - CompTIA Security+
@@ -13,6 +17,10 @@ I learn by building: lab environments, detections, automation and release contro
 - Google Cybersecurity Professional Certificate
 
 ## Featured Projects
+
+### [Kubernetes Attack Detection Lab](https://github.com/Tals101/home-cyberlab/tree/main/kubernetes-attack-detection-lab)
+
+Attack, detect, contain and harden a Kubernetes cluster with Falco, Fluent Bit, Elasticsearch and Kibana. Default Falco rules raised no alerts for internal network discovery; three custom rules closed the gap (3 of 3 fired), and Pod Security Standards rejected a privileged hostPath pod for 7 policy violations.
 
 ### [CyberOps Defense Group Professional Development Program](https://github.com/Tals101/cyberops-defense-group-professional-development-program)
 
@@ -29,7 +37,7 @@ Hands-on security projects built in my own lab:
 
 - **Wazuh:** [threat hunting](https://github.com/Tals101/home-cyberlab/tree/main/threat-hunting-with-wazuh) and [adversary emulation](https://github.com/Tals101/home-cyberlab/tree/main/adversary-emulation-lab) with Sysmon and Linux telemetry
 - **AWS:** [cloud threat detection](https://github.com/Tals101/home-cyberlab/tree/main/aws-cloud-threat-detection-lab) and [IAM detection](https://github.com/Tals101/home-cyberlab/tree/main/aws-iam-detection-lab) with CloudTrail, CloudWatch and GuardDuty
-- **Kubernetes:** [attack detection](https://github.com/Tals101/home-cyberlab/tree/main/kubernetes-attack-detection-lab) and a [cloud-native SOC](https://github.com/Tals101/home-cyberlab/tree/main/cloud-native-soc) with Falco, Grafana and Loki
+- **Kubernetes:** a [cloud-native SOC](https://github.com/Tals101/home-cyberlab/tree/main/cloud-native-soc) with Falco, Grafana and Loki
 - **Container security:** [image security pipeline](https://github.com/Tals101/home-cyberlab/tree/main/container-image-security-pipeline) and [Docker hardening](https://github.com/Tals101/home-cyberlab/tree/main/advanced-docker-lab)
 - **Detection engineering:** [Kubernetes detection rules](https://github.com/Tals101/home-cyberlab/tree/main/detection-engineering-k8s-lab), tested against simulated attacks
 
