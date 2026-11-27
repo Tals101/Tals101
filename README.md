@@ -1,20 +1,26 @@
 # Naftali Wodinsky
 
-Cybersecurity student at **Lynn University** (B.S. in Cybersecurity, minor in Data Analytics) working toward a role in **security engineering**. My interests are **SOC operations, cloud security, DevSecOps and security engineering**.
+Cybersecurity student at **Lynn University** (B.S. in Cybersecurity, minor in Data Analytics; 3.93 GPA, Dean's List, expected May 2028) and **Cybersecurity Intern at [Penti.ai](https://penti.ai/)**. I'm looking for a cybersecurity internship in **security operations, detection engineering, cloud security or DevSecOps**.
 
 I learn by building: lab environments, detections, automation and release controls, each tested against realistic scenarios and documented with the evidence behind the results, including what did not work.
 
 ## Experience
 
-- **Intern, [Penti.ai](https://penti.ai/)** (November 2026 – present): an AI-driven penetration testing platform that uses autonomous agents to show which exposed assets an attacker could actually reach.
+- **Cybersecurity Intern, [Penti.ai](https://penti.ai/)** (November 2026 – present): configure test scope and parameters for Penti.ai's agentic AI penetration-testing platform and review the automated results for security findings in a simulated company environment.
+- **Systems Administrator Intern, youbloom.com** (May – July 2026, remote): built Playwright end-to-end automation for cloud-hosted web apps on EC2, tested CI/CD deployment workflows with AWS SQS, automated Linux server health audits, and researched container hardening and secrets management.
 
 ## Certifications
 
-- CompTIA Security+
-- CompTIA Network+
-- CompTIA A+
-- AWS Certified Cloud Practitioner
-- Google Cybersecurity Professional Certificate
+- **CompTIA:** Security+, Network+, A+, Secure Infrastructure Specialist (CSIS), IT Operations Specialist (CIOS)
+- **Cloud and Kubernetes:** AWS Certified Cloud Practitioner; Certified Kubernetes Administrator (CKA), in progress (expected December 2026)
+- **Google:** Cybersecurity, IT Support, Project Management
+- **W3Schools:** Certified SQL Developer (October 2026)
+
+## Leadership and Training
+
+- **Vice President, Cybersecurity Club**, Lynn University (2026 – 2027)
+- **Competitive Blue Team Trainee, Cyber@UCI CCDC Training Program** (July – October 2026): live defense, incident response and service preservation on mock corporate networks under active Red Team pressure
+- **Mentee, ISACA Global Mentorship Program** (2026)
 
 ## Featured Projects
 
@@ -22,7 +28,7 @@ I learn by building: lab environments, detections, automation and release contro
 
 Attack, detect, contain and harden a Kubernetes cluster with Falco, Fluent Bit, Elasticsearch and Kibana. Default Falco rules raised no alerts for internal network discovery; three custom rules closed the gap (3 of 3 fired), and Pod Security Standards rejected a privileged hostPath pod for 7 policy violations.
 
-### [CyberOps Defense Group Professional Development Program](https://github.com/Tals101/cyberops-defense-group-professional-development-program)
+### [CyberOps Defense Group Professional Development Program](https://github.com/Tals101/cyberops-defense-group-professional-development-program) (AI-generated simulation; fictional company)
 
 Twelve progressively challenging cybersecurity engineering tickets, from an SSH brute-force investigation to a Kubernetes incident capstone. Each ticket is documented with its evidence, test results and open findings. Highlights:
 
@@ -33,7 +39,7 @@ Twelve progressively challenging cybersecurity engineering tickets, from an SSH 
 
 ### [Home CyberLab](https://github.com/Tals101/home-cyberlab)
 
-Hands-on security projects built in my own lab:
+Hands-on security projects built in my own lab. The [Resume Projects table](https://github.com/Tals101/home-cyberlab#resume-projects) links every project on my resume to its lab folders. Highlights:
 
 - **Wazuh:** [threat hunting](https://github.com/Tals101/home-cyberlab/tree/main/threat-hunting-with-wazuh) and [adversary emulation](https://github.com/Tals101/home-cyberlab/tree/main/adversary-emulation-lab) with Sysmon and Linux telemetry
 - **AWS:** [cloud threat detection](https://github.com/Tals101/home-cyberlab/tree/main/aws-cloud-threat-detection-lab) and [IAM detection](https://github.com/Tals101/home-cyberlab/tree/main/aws-iam-detection-lab) with CloudTrail, CloudWatch and GuardDuty
